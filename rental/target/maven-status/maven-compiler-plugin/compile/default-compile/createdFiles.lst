@@ -1,0 +1,5 @@
+com\vladislav\rental\RentalApplication.class
+com\vladislav\rental\entity\Property.class
+com\vladislav\rental\dto\ErrorResponse.class
+com\vladislav\rental\controller\PropertyController.class
+com\vladislav\rental\repository\PropertyRepository.class
